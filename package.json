@@ -1,0 +1,12 @@
+{
+  "name": "vport-online-server",
+  "version": "1.0.0",
+  "description": "GTA V iOS Roleplay Server with Guest Script Support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
